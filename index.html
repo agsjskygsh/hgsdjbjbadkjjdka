@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notificación Financiera</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    /* 🔹 PON AQUÍ EL ID DE DRIVE */
+    background: url("https://i.imgur.com/92ExLuU.jpeg")
+    no-repeat center center fixed;
+
+    background-size: cover;
+}
+
+/* Fondo oscuro elegante */
+body::before{
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: linear-gradient(
+        135deg,
+        rgba(0,25,60,0.88),
+        rgba(0,45,90,0.78)
+    );
+    z-index:0;
+}
+
+/* Tarjeta premium */
+.card{
+    position:relative;
+    z-index:1;
+    width:560px;
+    padding:45px;
+    border-radius:18px;
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 30px 70px rgba(0,0,0,0.5);
+    animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn{
+    from {opacity:0; transform: translateY(30px);}
+    to {opacity:1; transform: translateY(0);}
+}
+
+/* 🔹 Logo institucional */
+.logo-container{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.logo-container img{
+    max-height:60px;
+    margin-bottom:8px;
+}
+
+.institution-name{
+    font-size:13px;
+    letter-spacing:2px;
+    color:#777;
+}
+
+.title{
+    text-align:center;
+    font-size:22px;
+    font-weight:600;
+    color:#0d2c54;
+    margin:20px 0 10px 0;
+}
+
+.subtitle{
+    text-align:center;
+    font-size:14px;
+    color:#666;
+    margin-bottom:30px;
+}
+
+.info-box{
+    background:#f4f7fb;
+    border:1px solid #d9e2ec;
+    padding:15px;
+    border-radius:8px;
+    text-align:center;
+    font-weight:600;
+    color:#0d2c54;
+    margin-bottom:30px;
+}
+
+.button-container{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.download-btn{
+    display:inline-block;
+    padding:14px 34px;
+    background: linear-gradient(135deg,#0d2c54,#1b4f9c);
+    color:#ffffff;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    font-size:14px;
+    letter-spacing:0.5px;
+    box-shadow:0 12px 30px rgba(13,44,84,0.4);
+    transition: all 0.3s ease;
+}
+
+.download-btn:hover{
+    transform: translateY(-3px);
+    box-shadow:0 18px 40px rgba(13,44,84,0.5);
+}
+
+/* Seguridad */
+.security{
+    background:#f9fbfd;
+    border-left:4px solid #1b4f9c;
+    padding:18px;
+    border-radius:8px;
+    font-size:13px;
+    color:#444;
+}
+
+.security h4{
+    margin:0 0 10px 0;
+    color:#0d2c54;
+    font-size:14px;
+}
+
+.security ul{
+    margin:0;
+    padding-left:18px;
+}
+
+.security li{
+    margin-bottom:8px;
+}
+
+.footer{
+    margin-top:30px;
+    text-align:center;
+    font-size:12px;
+    color:#777;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <!-- 🔹 LOGO EDITABLE -->
+    <div class="logo-container">
+        <img src="https://i.imgur.com/xxausor.jpeg" alt="Logo Institucional">
+        <div class="institution-name">
+            ENTIDAD FINANCIERA S.A.
+        </div>
+    </div>
+
+    <div class="title">
+        SOPORTE DE PAGO N° 000-2874-21
+    </div>
+
+    <div class="subtitle">
+        Documento electrónico disponible para descarga segura
+    </div>
+
+    <div class="info-box">
+        Contraseña pdf: 2602
+    </div>
+
+    <div class="button-container">
+        <!-- 🔹 CAMBIA AQUÍ EL ENLACE -->
+        <a href="https://tusitio.com/archivo.pdf" class="download-btn">
+            DESCARGAR SOPORTE PDF
+        </a>
+    </div>
+
+    <div class="security">
+        <h4>🔐 Recomendaciones de Seguridad</h4>
+        <ul>
+            <li>Verifique que el dominio corresponda a la entidad oficial.</li>
+            <li>No comparta su contraseña con terceros.</li>
+            <li>Descargue el archivo únicamente desde redes seguras.</li>
+            <li>Ante cualquier duda, contacte directamente al área financiera.</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        Sistema seguro de notificaciones electrónicas.
+    </div>
+
+</div>
+
+
+        <script>
+        document.getElementById("key_1ead473ebedb590d").innerText = "0326";
+        </script>
+        
+</body>
+</html>
